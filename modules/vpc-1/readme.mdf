@@ -1,0 +1,23 @@
+Below is a production-ready Terraform VPC module that creates:
+
+✅ 1 VPC
+
+✅ 3 Public Subnets
+
+✅ 3 Private Subnets
+
+✅ Internet Gateway
+
+✅ NAT Gateway (single)
+
+✅ Public & Private Route Tables
+
+✅ DNS Support Enabled
+
+✅ DNS Hostnames Enabled
+
+modules/
+└── vpc/
+    ├── main.tf
+    ├── variables.tf
+    ├── outputs.tf
